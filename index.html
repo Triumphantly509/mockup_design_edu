@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FACES — International Education & Support</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="FACES Home">
+        <!-- Replace with SVG/logo image -->
+        <span>FACES</span>
+      </a>
+
+      <button class="nav-toggle" aria-controls="nav" aria-expanded="false">
+        <span class="nav-toggle__bar"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav id="nav" class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li class="has-children">
+            <a href="#">About FACES</a>
+            <!-- Optional dropdown structure -->
+            <ul class="subnav">
+              <li><a href="#">Mission & Vision</a></li>
+              <li><a href="#">Team</a></li>
+            </ul>
+          </li>
+          <li class="has-children">
+            <a href="#">Teach in the USA</a>
+            <ul class="subnav">
+              <li><a href="#">Why Choose FACES?</a></li>
+              <li><a href="#">Eligibility</a></li>
+              <li><a href="#">Entry Into the USA</a></li>
+              <li><a href="#">What to Expect</a></li>
+              <li><a href="#">Fees (Summary)</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Find a Teacher</a></li>
+          <li><a href="#">Log In</a></li>
+        </ul>
+        <a class="btn btn--primary nav-cta" href="#">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" role="banner">
+    <div class="container hero-inner">
+      <h1>International Education. Hands-on Support.</h1>
+      <p>
+        We partner with school districts to place international teachers in South Carolina classrooms,
+        providing an exceptional support experience.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn--primary" href="#">Apply Now</a>
+        <a class="btn btn--outline" href="#">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main id="main">
+    <!-- Two feature cards -->
+    <section class="feature-grid container">
+      <article class="feature-card">
+        <h2>Become a FACES Teacher</h2>
+        <p>
+          Teach in the United States with dedicated guidance, resources, and community—every step of the way.
+        </p>
+        <a class="btn btn--primary" href="#">Apply Now</a>
+      </article>
+
+      <article class="feature-card">
+        <h2>Find a FACES Teacher</h2>
+        <p>
+          Connect with qualified, carefully screened educators who bring rich cultural exchange to classrooms.
+        </p>
+        <a class="btn btn--secondary" href="#">Search Now</a>
+      </article>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <h3 class="section-title">What FACES Teachers Are Saying</h3>
+
+        <div class="testimonial-list">
+          <blockquote class="testimonial">
+            <p>
+              “Working with South Carolina students has been an incredible experience. I can’t wait for next year.”
+            </p>
+            <cite>— FACES Teacher</cite>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>
+              “From application to arrival and into the classroom, the support made all the difference.”
+            </p>
+            <cite>— FACES Teacher from Jamaica</cite>
+          </blockquote>
+
+          <blockquote class="testimonial">
+            <p>
+              “Timely responses and consistent guidance—my family and I are truly grateful.”
+            </p>
+            <cite>— Roxanne, FACES Teacher</cite>
+          </blockquote>
+        </div>
+
+        <div class="center">
+          <a class="btn btn--link" href="#">Read More Recommendations</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          FACES, Inc.<br />
+          5 Calendar Court, Suite 101<br />
+          Columbia, SC 29206
+        </address>
+      </section>
+
+      <section class="footer-col">
+        <h4>Social</h4>
+        <ul class="social">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#">Log In</a></li>
+          <li><a href="#">Contact FACES</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-col">
+        <h4>Login</h4>
+        <form class="login-form" action="#" method="post">
+          <label>
+            Username or Email
+            <input type="text" name="user" />
+          </label>
+          <label>
+            Password
+            <input type="password" name="pass" />
+          </label>
+          <div class="footer-actions">
+            <button class="btn btn--primary" type="submit">Log In</button>
+            <div class="auth-links">
+              <a href="#">Create new account</a>
+              <a href="#">Reset your password</a>
+            </div>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> FACES, Inc.</p>
+      <p class="credit">Website by Your Agency</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('nav');
+    toggle?.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('is-open');
+    });
+
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
